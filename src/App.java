@@ -27,7 +27,7 @@ public class App {
         System.out.println("----------------------------------\n");
         System.out.println("p /\\ ~q v (r v q) \n");
         System.out.println("Tabla de verdad:");
-        System.out.println("p\t | q\t | r\t | ~q\t | p /\\ ~q\t | r V q\t | p /\\ ~q V (r v q)");
+        System.out.println("p\t |q\t | r\t | ~q\t | p /\\ ~q\t | r V q\t | p /\\ ~q V (r v q)");
         System.out.println("---------------------------------------------------------");
 
 
@@ -36,7 +36,7 @@ public class App {
         for ( boolean p : valores) {
             for (boolean q : valores) {
                 for (boolean r : valores) {
-                    System.out.printf("%6b\t | %6b\t | %6b\t | %6b\t | %6b\t\t | %6b\t | %6b\n", p, q, r, logica.negacion(q), logica.conjuncion(p, logica.negacion(q)), logica.disyuncionDebil(r, q), logica.disyuncionDebil(logica.conjuncion(p, logica.negacion(q)), logica.disyuncionDebil(r, q)));
+                    System.out.printf("%b\t |%b\t |%b\t |%b\t |%b\t\t |%b\t\t |%b\n", p, q, r, logica.negacion(q), logica.conjuncion(p, logica.negacion(q)), logica.disyuncionDebil(r, q), logica.disyuncionDebil(logica.conjuncion(p, logica.negacion(q)), logica.disyuncionDebil(r, q)));
                 }
             }
         }
@@ -44,18 +44,18 @@ public class App {
         
         System.out.println("~(p v q) /\\ (~p v r) \n");
         System.out.println("Tabla de verdad:");
-        System.out.println("p\t | q\t | r\t | ~p\t | p V q\t | ~(p V q)\t | ~p V r\t | ~(p v q) /\\ (~p v r)");
+        System.out.println("p\t |q\t |r\t |~p\t |p V q\t |~(p V q)\t |~p V r\t |~(p v q) /\\ (~p v r)");
 
         System.out.println("---------------------------------------------------------");
 
         for ( boolean p : valores) {
             for (boolean q : valores) {
                 for (boolean r : valores) {
-                    System.out.printf("%6b\t | %6b\t | %6b\t | %6b\t | %6b\t | %6b\t\t | %6b\t | %6b\n", p, q, r, logica.negacion(p), logica.disyuncionDebil(p, q), logica.negacion(logica.disyuncionDebil(p, q)), logica.disyuncionDebil(logica.negacion(p), r), logica.conjuncion(logica.negacion(logica.disyuncionDebil(p, q)), logica.disyuncionDebil(logica.negacion(p), r)));
+                    System.out.printf("%b\t |%b\t |%b\t |%b\t |%b\t |%b\t\t |%b\t\t |%b\n", p, q, r, logica.negacion(p), logica.disyuncionDebil(p, q), logica.negacion(logica.disyuncionDebil(p, q)), logica.disyuncionDebil(logica.negacion(p), r), logica.conjuncion(logica.negacion(logica.disyuncionDebil(p, q)), logica.disyuncionDebil(logica.negacion(p), r)));
                 }
             }
         }
-        System.out.println("\n----------------------------------\n");
+        System.out.println("\n-------------------------------------------------------------------------------------------------\n");
 
     }
 }

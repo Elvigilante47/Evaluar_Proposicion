@@ -125,6 +125,12 @@ public class Logica {
      * Significado: TRUE si ambos operandos tienen el mismo valor de verdad
      * FALSE si tienen valores de verdad diferentes
      * Tabla:
+     * P | Q | P XNOR Q
+     * --------------
+     * V | V |   V
+     * V | F |   F
+     * F | V |   F
+     * F | F |   V
     */
     public boolean xnor(boolean p, boolean q) {
         return p == q;
